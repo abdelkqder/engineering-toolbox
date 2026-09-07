@@ -201,6 +201,6 @@ MIT License — free to use, modify, and distribute.
 
 ## Author
 
-Built by **[Your Name]** — mechanical engineering + Python.
+Built by Abdelkader Ben Gara — mechanical engineering + Python.
 
 If this helped you, consider giving it a ⭐ on GitHub.
